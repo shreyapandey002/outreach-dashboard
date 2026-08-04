@@ -1,0 +1,6 @@
+{
+  "name": "Outreach Email Analytics",
+  "description": "Real-time outreach email analytics dashboard monitoring campaign performance and email engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
